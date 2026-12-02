@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import api from "../services/api";
 import SearchForm from "../components/SearchForm";
-import TrainCard from "../components/TrainCard";
+import TrainCard from "../components/TrainCard.jsx";
 
 export default function SearchTrains() {
   const [searchParams] = useSearchParams();
